@@ -6,7 +6,7 @@ The results are shown when the test ends.
 
 The test is self explanatory really. Spot the figure set of four figures on the left box reappear in the "visually noisy" right rectangle. Click on the figure scores the given picture and lets you move on to the next picture to search in. 
 
-Good score in this test seems to be below 5 seconds per figure and around 1 click per figure with maybe 20% additional misses. Although some tests may present too many figure that overlap too much and these take longer to solve. However the power of statistics would drive them out. At present the program does not distinguish minimal figure distance and multiple overlap problems. It can be brought up as a feature.
+Good score in this test seems to be below 5 seconds per figure, 4 seconds can be achieved and around 1 click per one figure with around 20% additional misses over the course of the test run. Although some tests may present too many figures which overlap too closely, these take longer to solve. However the power of statistics would drive them out. At present the program does not distinguish minimal figure distance and multiple overlap problems. It can be brought up as a feature.
 
 
 
