@@ -4,5 +4,9 @@ Choose the amount of other figures - 10 is a good balance. Choose the number of 
 Go starts the game and the time count begins.
 The results are shown when the test ends. 
 
-Good score in this test seems to be just below 5 seconds per figure and 1 click per figure.
+The test is self explanatory really. Spot the figure set of four figures on the left box reappear in the "visually noisy" right rectangle. Click on the figure scores the given picture and lets you move on to the next picture to search in. 
+
+Good score in this test seems to be below 5 seconds per figure and around 1 click per figure with maybe 20% additional misses. Although some tests may present too many figure that overlap too much and these take longer to solve. However the power of statistics would drive them out. At present the program does not distinguish minimal figure distance and multiple overlap problems. It can be brought up as a feature.
+
+
 
